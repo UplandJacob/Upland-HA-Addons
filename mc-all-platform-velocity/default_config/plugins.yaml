@@ -47,7 +47,7 @@ packaged_plugins:
   geyser:
     url: "https://download.geysermc.org/v2/projects/geyser/versions/{version}/builds/{build}/downloads/velocity"
     version: 2.12.2
-    build: 1329
+    build: 1332
     file: "Geyser.jar"
   geyser_extras:
     url: "https://github.com/GeyserExtras/GeyserExtras/releases/download/{version}/GeyserExtras-Velocity.jar"
@@ -107,7 +107,7 @@ packaged_plugins:
 velocity:
   url: "https://fill-data.papermc.io/v1/objects/{sha}/velocity-{version}-{build}.jar"
   version: 4.3.2-SNAPSHOT
-  build: 54
-  sha: d6d54f838b19066b5093e001cd35f278041487e8e9a637f71cc518df0f28bd94
+  build: 56
+  sha: b0f6f8cc2e626da9a9064a88f6d1057cc541b2deb3816775e8520f100baa1111
 current_installed_urls: # keeps track of the last download url of velocity and each plugin
 current_installed_files: # keeps track of the last file name each plugin for handling changing placeholders
