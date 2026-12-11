@@ -107,7 +107,7 @@ packaged_plugins:
 velocity:
   url: "https://fill-data.papermc.io/v1/objects/{sha}/velocity-{version}-{build}.jar"
   version: 4.3.2-SNAPSHOT
-  build: 57
-  sha: 106cd1a1fd9830561d5a24568766c9f549541c2ccd23e87ce00adf972280c9ed
+  build: 59
+  sha: 6622980619aead6af068aa92cc4d0b2078c1e1e58720d17afde213149397c9df
 current_installed_urls: # keeps track of the last download url of velocity and each plugin
 current_installed_files: # keeps track of the last file name each plugin for handling changing placeholders
