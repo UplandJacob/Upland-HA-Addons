@@ -91,13 +91,13 @@ packaged_plugins:
     enabled: false
   skinsrestorer:
     url: "https://github.com/SkinsRestorer/SkinsRestorer/releases/download/{version}/SkinsRestorer.jar"
-    version: 15.12.6
+    version: 15.12.7
     file: "SkinsRestorer.jar"
     enabled: false
   luckperms:
     url: "https://cdn.modrinth.com/data/Vebnzrzj/versions/{versionID}/LuckPerms-Bukkit-{version}.jar"
-    versionID: "b0mk8uS6"
-    version: 5.5.71
+    versionID: "kDV5uNjT"
+    version: 5.5.95
     file: "LuckPerms.jar"
     enabled: false
   fawe:
