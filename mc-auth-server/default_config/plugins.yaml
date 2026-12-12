@@ -71,17 +71,17 @@ packaged_plugins:
     file: "WebConsole.jar"
   viaversion:
     url: "https://hangarcdn.papermc.io/plugins/ViaVersion/ViaVersion/versions/{version}/PAPER/ViaVersion-{version}.jar"
-    version: 5.12.3
+    version: 5.13.0
     file: "ViaVersion.jar"
     enabled: false
   viabackwards:
     url: "https://hangarcdn.papermc.io/plugins/ViaVersion/ViaBackwards/versions/{version}/PAPER/ViaBackwards-{version}.jar"
-    version: 5.12.3
+    version: 5.13.0
     file: "ViaBackwards.jar"
     enabled: false
   viarewind:
     url: "https://hangarcdn.papermc.io/plugins/ViaVersion/ViaRewind/versions/{version}/PAPER/ViaRewind-{version}.jar"
-    version: 4.2.0
+    version: 4.2.1
     file: "ViaRewind.jar"
     enabled: false
   vialegacy:
@@ -91,19 +91,19 @@ packaged_plugins:
     enabled: false
   skinsrestorer:
     url: "https://github.com/SkinsRestorer/SkinsRestorer/releases/download/{version}/SkinsRestorer.jar"
-    version: 15.12.6
+    version: 15.12.7
     file: "SkinsRestorer.jar"
     enabled: false
   luckperms:
     url: "https://cdn.modrinth.com/data/Vebnzrzj/versions/{versionID}/LuckPerms-Bukkit-{version}.jar"
-    versionID: "b0mk8uS6"
-    version: 5.5.71
+    versionID: "kDV5uNjT"
+    version: 5.5.95
     file: "LuckPerms.jar"
     enabled: false
   fawe:
     url: "https://ci.athion.net/job/FastAsyncWorldEdit/{build}/artifact/artifacts/FastAsyncWorldEdit-Paper-{version}-SNAPSHOT-{build}.jar"
     version: 2.16.4
-    build: 1443
+    build: 1448
     file: "FastAsyncWorldEdit.jar"
     enabled: false
   worldguard:
