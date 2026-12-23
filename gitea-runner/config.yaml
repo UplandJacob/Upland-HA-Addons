@@ -15,7 +15,7 @@ docker_api: true
 
 map:
   - data:rw
-  - type: addon_config
+  - type: app_config
     path: /config
     read_only: false
 

@@ -1,6 +1,6 @@
 # Minecraft All-Platform Velocity Proxy Beta
 
-![Addon Stage](https://img.shields.io/badge/Addon%20stage-beta_stable-green.svg)
+![App Stage](https://img.shields.io/badge/App%20stage-beta_stable-green.svg)
 ![GitHub License](https://img.shields.io/github/license/Uplandjacob/Upland-ha-addons)
 
 ![Supports aarch64 Architecture](https://img.shields.io/badge/aarch64-yes-green.svg?style=flat)

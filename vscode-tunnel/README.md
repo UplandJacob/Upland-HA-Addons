@@ -1,6 +1,6 @@
 # VSCode Tunnel
 
-![Addon Stage](https://img.shields.io/badge/Addon%20stage-ready-green.svg)
+![App Stage](https://img.shields.io/badge/App%20stage-ready-green.svg)
 ![GitHub License](https://img.shields.io/github/license/Uplandjacob/Upland-ha-addons)
 
 ![Supports aarch64 Architecture](https://img.shields.io/badge/aarch64-yes-green.svg?style=flat)
@@ -11,9 +11,9 @@
 
 ## About
 
-The VSCode Tunnel addon runs a fully featured VSCode tunnel server that can be accessed from [vscode.dev](https://vscode.dev) and supports all extentions (at least all I have tested with a bit of work).
+The VSCode Tunnel app runs a fully featured VSCode tunnel server that can be accessed from [vscode.dev](https://vscode.dev) and supports all extentions (at least all I have tested with a bit of work).
 
-`git`, `ssh`, and `docker-cli` come pre-installed, supporting anything with Docker ('Protection Mode' must be disabled for Docker. It uses HA's `docker.sock`) Anything that is stored in `~` (including ssh keys, git configs, etc.) are saved. If you want to install other features, you may use the `vscode-tunnel.sh` file in the config to auto-run on addon startup (see below for the Hadolint example).
+`git`, `ssh`, and `docker-cli` come pre-installed, supporting anything with Docker ('Protection Mode' must be disabled for Docker. It uses HA's `docker.sock`) Anything that is stored in `~` (including ssh keys, git configs, etc.) are saved. If you want to install other features, you may use the `vscode-tunnel.sh` file in the config to auto-run on app startup (see below for the Hadolint example).
 
 ## Install
 
@@ -31,10 +31,10 @@ or go to the **Add-on Store -> repositories** and add: <https://github.com/Uplan
 
 ## Setup
 
-1. Install the addon. If you wish to use anything with docker, you must disable 'Protection Mode'.
+1. Install the app. If you wish to use anything with docker, you must disable 'Protection Mode'.
 2. If you want your tunnel registered with GitHub, enable 'GitHub login', leave off for Microsoft.
-3. Start the addon. Check the logs to open the login link and enter the code.
-4. Open the link in a browser: <https://vscode.dev/tunnel/TUNNEL_NAME/config/workspace>. You can open any other folder including other addon configs and HA's configs (<https://vscode.dev/tunnel/TUNNEL_NAME> for literally everything). Or <https://vscode.dev/tunnel/TUNNEL_NAME/addons> for local addons.
+3. Start the app. Check the logs to open the login link and enter the code.
+4. Open the link in a browser: <https://vscode.dev/tunnel/TUNNEL_NAME/config/workspace>. You can open any other folder including other app configs and HA's configs (<https://vscode.dev/tunnel/TUNNEL_NAME> for literally everything). Or <https://vscode.dev/tunnel/TUNNEL_NAME/addons> for local apps.
 
 ## Other uses
 

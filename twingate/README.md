@@ -1,6 +1,6 @@
 # Twingate
 
-![Addon Stage](https://img.shields.io/badge/Addon%20stage-not_ready-red.svg)
+![App Stage](https://img.shields.io/badge/App%20stage-not_ready-red.svg)
 ![GitHub License](https://img.shields.io/github/license/Uplandjacob/Upland-ha-addons)
 
 ![Supports aarch64 Architecture](https://img.shields.io/badge/aarch64-yes-green.svg?style=flat)
@@ -32,7 +32,7 @@ or go to the **Add-on Store -> repositories** and add: <https://github.com/Uplan
 1. Go to [twingate.com](https://www.twingate.com) and create an account and network.
 2. Create a remote network and resource.
 3. Create a connector, choose 'docker', generate tokens and input the extra options however you want.
-4. in the 'Configuration' tab of this addon, copy in the information from the Twingate website.
+4. in the 'Configuration' tab of this app, copy in the information from the Twingate website.
 
 <!-- Other style of badges:
 [install-badge]: https://img.shields.io/badge/Install%20on%20my-Home%20Assistant-41BDF5?logo=home-assistant

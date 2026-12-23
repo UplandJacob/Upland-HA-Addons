@@ -1,6 +1,6 @@
 # Minecraft All-Platform Velocity Proxy
 
-![Addon Stage](https://img.shields.io/badge/Addon%20stage-stable-green.svg)
+![App Stage](https://img.shields.io/badge/App%20stage-stable-green.svg)
 ![GitHub License](https://img.shields.io/github/license/Uplandjacob/Upland-ha-addons)
 
 ![Supports aarch64 Architecture](https://img.shields.io/badge/aarch64-yes-green.svg?style=flat)
@@ -20,7 +20,7 @@ Run a proxy for a Minecraft Paper server to allow java, bedrock, and Eaglercraft
 - Updated to EaglerXServer (new config files)
 - Updated Velocity (Now that EaglerXServer supports it)
 - Auto download Floodgate database drivers
-- `plugins.yaml` allows you to define any plugin to be automatically downloaded and update any plugins packaged with the addon
+- `plugins.yaml` allows you to define any plugin to be automatically downloaded and update any plugins packaged with the app
 - Any custom files for the proxy (the old version only supported certain folders)
 - Updated config in the UI - Trimmed out some advanced options; you can still change them in their respective config files
 - Automatically set the Server Name, Max Players, and MOTD in all 3 places: Velocity, EaglerXServer, and Geyser (with automatically converting MOTD from MiniMessage)

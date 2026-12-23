@@ -1,4 +1,4 @@
-# In this file, plugins (or any other addons) can be defined to be automatically downloaded on addon startup.
+# In this file, plugins (or any other addons) can be defined to be automatically downloaded on app startup.
 #
 # Ones in the 'packaged_plugins' section, I (UplandJacob) update in the repository (with the help of a bot) so you don't have to.
 #   If you want to change them for any reason, such as being out of date, you can override any part of them with the 'packaged_plugins_overrides' section.
@@ -8,7 +8,7 @@
 # You can enable plugins that are disabled by default by using the overrides and setting 'enabled' to 'true'
 #   If a plugin was previously enabled and you disable it, '.disabled' will automatically be added to the file name.
 #   If you then re-enabled it, '.disabled' will be removed again.
-#   If you delete an addon's information entirely (only workes with 'custom_plugins'), it will stay.
+#   If you delete an addon's information entirely (only works with 'custom_plugins'), it will stay.
 ############ ---------------------------------------------------------------------- ############
 
 packaged_plugins_overrides:
@@ -47,9 +47,8 @@ packaged_plugins:
     build: 143
     file: "Floodgate.jar"
   authme:
-    url: "https://cdn.modrinth.com/data/3IEZ9vol/versions/{versionID}/AuthMe-{version}-FORK-Universal.jar"
-    versionID: "oezVemzR"
-    version: 5.7.0
+    url: "https://github.com/AuthMe/AuthMeReloaded/releases/download/{version}/AuthMe-{version}-Paper.jar"
+    version: 6.0.1
     file: "AuthMe.jar"
   authme_velocity:
     url: "https://github.com/4drian3d/AuthMeVelocity/releases/download/{version}/AuthMeVelocity-Paper-{version}.jar"

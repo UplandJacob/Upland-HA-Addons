@@ -2,9 +2,9 @@
 [![Build Status](https://github.com/UplandJacob/Upland-HA-Addons/actions/workflows/builder.yaml/badge.svg)](https://github.com/UplandJacob/Upland-HA-Addons/actions/workflows/builder.yaml)
 [![Hadolint Status](https://github.com/UplandJacob/Upland-HA-Addons/actions/workflows/hadolint.yaml/badge.svg)](https://github.com/UplandJacob/Upland-HA-Addons/actions/workflows/hadolint.yaml)
 
-# Upland-HA-Addons
+# Upland Home Assistant Apps
 
-A repository for all my Home Assistant addons. Since I host a Minecraft server and website, many of these are related hosting and developing.
+A repository for all my Home Assistant apps. Since I host a Minecraft server and website, many of these are related hosting and developing.
 
 ## Install
 
@@ -12,7 +12,7 @@ A repository for all my Home Assistant addons. Since I host a Minecraft server a
 
 or go to the **Add-on Store -> repositories** and add: <https://github.com/UplandJacob/Upland-HA-Addons>
 
-## Functional Addons
+## Functional Apps
 
 ### [Flask Server](/vscode-tunnel)
 
@@ -22,9 +22,9 @@ or go to the **Add-on Store -> repositories** and add: <https://github.com/Uplan
 
 ### [VSCode Tunnel](/vscode-tunnel)
 
-The VSCode Tunnel addon runs a fully featured [VSCode Tunnel](https://code.visualstudio.com/docs/remote/tunnels) server that can be accessed from [vscode.dev](https://vscode.dev) and supports all extentions (at least all I have tested with a bit of work). This supports even more than the Community Addon: [Studio Code Server](https://github.com/hassio-addons/addon-vscode).
+The VSCode Tunnel app runs a fully featured [VSCode Tunnel](https://code.visualstudio.com/docs/remote/tunnels) server that can be accessed from [vscode.dev](https://vscode.dev) and supports all extentions (at least all I have tested with a bit of work). This supports even more than the Community App: [Studio Code Server](https://github.com/hassio-addons/app-vscode).
 
-`git`, `ssh`, and anything `docker` is supported ('Protection Mode' must be disabled for Docker.) Anything that is stored in `~` (including ssh keys, git configs, etc.) are saved. If you want to install other features, you may use the `vscode-tunnel.sh` file in the config to auto-run on addon startup (this is how I got Hadolint to work).
+`git`, `ssh`, and anything `docker` is supported ('Protection Mode' must be disabled for Docker.) Anything that is stored in `~` (including ssh keys, git configs, etc.) are saved. If you want to install other features, you may use the `vscode-tunnel.sh` file in the config to auto-run on app startup (this is how I got Hadolint to work).
 
 [![Show dashboard of add-on.](https://my.home-assistant.io/badges/supervisor_addon.svg)](https://my.home-assistant.io/redirect/supervisor_addon/?addon=d78ad65c_vscode-tunnel)
 
@@ -32,7 +32,7 @@ The VSCode Tunnel addon runs a fully featured [VSCode Tunnel](https://code.visua
 
 [Playit.gg](https://playit.gg) is a global proxy that allows anyone to host a server without port forwarding.
 <!-- CSpell: words williamcorsel -->
-Original inspiration thanks to the [Benjamin589 PR](https://github.com/williamcorsel/hassio-addons/pull/26) in [williamcorsel/hassio-addons](https://github.com/williamcorsel/hassio-addons) that used the `alex33856/playitgg-docker` image. The Dockerfile for this addon uses the majority of that Dockerfile.
+Original inspiration thanks to the [Benjamin589 PR](https://github.com/williamcorsel/hassio-addons/pull/26) in [williamcorsel/hassio-addons](https://github.com/williamcorsel/hassio-addons) that used the `alex33856/playitgg-docker` image. The Dockerfile for this app uses the majority of that Dockerfile.
 
 [![Show dashboard of add-on.](https://my.home-assistant.io/badges/supervisor_addon.svg)](https://my.home-assistant.io/redirect/supervisor_addon/?addon=d78ad65c_playitgg)
 

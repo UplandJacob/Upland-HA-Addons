@@ -1,6 +1,6 @@
 # Flask Server
 
-![Addon Stage](https://img.shields.io/badge/Addon%20stage-ready-green.svg)
+![App Stage](https://img.shields.io/badge/App%20stage-ready-green.svg)
 ![GitHub License](https://img.shields.io/github/license/Uplandjacob/Upland-ha-addons)
 
 ![Supports aarch64 Architecture](https://img.shields.io/badge/aarch64-yes-green.svg?style=flat)
@@ -13,7 +13,7 @@
 
 Flask is a Python webserver primarily used for testing web applications with APIs, but is an great server for any sort of simple site or API you need.
 
-This addon provides a full Python environment with Flask installed, and a simple "Hello World" app to get you started. You can add any other Python libraries you need by adding them to `requirements.txt` in the addon config folder.
+This app provides a full Python environment with Flask installed, and a simple "Hello World" app to get you started. You can add any other Python libraries you need by adding them to `requirements.txt` in the app config folder.
 
 **This is the dev version. It has debug mode enabled by default and will get new features before the production version.**
 
@@ -33,7 +33,7 @@ or go to the **Add-on Store -> repositories** and add: <https://github.com/Uplan
 
 ## Setup
 
-1. Install the addon and start it to generate the environment.
-2. Any Python libraries you need, you can add to 'requirements.txt' in 'addon_configs/d78ad65c_flask-dev'. (To get the version, run `pip install --dry-run PACKAGE` [requires `--break-system-packages` flag inside addon] and look at the first version on the 'Would install...' line.) Restart the addon to let them automatically download.
-3. You may then edit the app using the VS Code Server addon, SFTP+VSCode on another computer, or by opening <https://vscode.dev/tunnel/TUNNEL_NAME/addon_configs/d78ad65c_flask-dev/flask> with my [VSCode Tunnel addon](/vscode-tunnel/).
+1. Install the app and start it to generate the environment.
+2. Any Python libraries you need, you can add to 'requirements.txt' in 'app_configs/d78ad65c_flask-dev'. (To get the version, run `pip install --dry-run PACKAGE` [requires `--break-system-packages` flag inside app] and look at the first version on the 'Would install...' line.) Restart the app to let them automatically download.
+3. You may then edit the app using the VS Code Server app, SFTP+VSCode on another computer, or by opening <https://vscode.dev/tunnel/TUNNEL_NAME/app_configs/d78ad65c_flask-dev/flask> with my [VSCode Tunnel app](/vscode-tunnel/).
 4. While `debug=True`, anytime `main.py` is saved, Flask will detect it and automatically restart the server.

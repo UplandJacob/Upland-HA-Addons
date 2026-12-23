@@ -1,6 +1,6 @@
 # MC auth server
 
-![Addon Stage](https://img.shields.io/badge/Addon%20stage-ready-green.svg)
+![App Stage](https://img.shields.io/badge/App%20stage-ready-green.svg)
 ![GitHub License](https://img.shields.io/github/license/Uplandjacob/Upland-ha-addons)
 
 ![Supports aarch64 Architecture](https://img.shields.io/badge/aarch64-yes-green.svg?style=flat)
@@ -29,6 +29,6 @@ or go to the **Add-on Store -> repositories** and add: <https://github.com/Uplan
 
 ## Setup
 
-1. Install the addon (see above).
+1. Install the app (see above).
 2. Configure proxy forwarding mode and any other settings you want in the 'Configuration' tab.
-3. Use something like Filebrowser to open 'addon_configs/d78ad65c_mc-auth-server/plugins.yaml' and use the overrides to enable any optional plugins you want for your proxy setup.
+3. Use something like Filebrowser to open 'app_configs/d78ad65c_mc-auth-server/plugins.yaml' and use the overrides to enable any optional plugins you want for your proxy setup.

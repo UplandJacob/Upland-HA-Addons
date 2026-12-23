@@ -1,6 +1,6 @@
 # Playit.gg Agent
 
-![Addon Stage](https://img.shields.io/badge/Addon%20stage-ready-green.svg)
+![App Stage](https://img.shields.io/badge/App%20stage-ready-green.svg)
 ![GitHub License](https://img.shields.io/github/license/Uplandjacob/Upland-ha-addons)
 
 ![Supports aarch64 Architecture](https://img.shields.io/badge/aarch64-yes-green.svg?style=flat)
@@ -13,7 +13,7 @@
 
 Playit.gg is a global proxy that allows anyone to host a server without port forwarding.
 <!-- CSpell: words williamcorsel -->
-Original inspiration thanks to the [Benjamin589 PR](https://github.com/williamcorsel/hassio-addons/pull/26) `williamcorsel/hassio-addons` that used the `alex33856/playitgg-docker` image. The Dockerfile for this addon uses the majority of alex33856's Dockerfile.
+Original inspiration thanks to the [Benjamin589 PR](https://github.com/williamcorsel/hassio-addons/pull/26) `williamcorsel/hassio-addons` that used the `alex33856/playitgg-docker` image. The Dockerfile for this app uses the majority of alex33856's Dockerfile.
 
 ## Install
 
