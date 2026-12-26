@@ -144,7 +144,7 @@ jobs:
           echo "current version: $currentVers"
 
           if [ "$latestVers" != "$currentVers" ]; then
-            echo "changed=${{ env.changed }} ViaRewind" >> $GITHUB_ENV;
+            echo "changed=${{ env.changed }} ViaRewind-Legacy-Support" >> $GITHUB_ENV;
             yq eval -i "${{ env.PLs }}.vialegacy.version = \"$latestVers\" | ${{ env.PLs }}.vialegacy.version style=\"\"" ${{ env.VERS_FILE }}
           fi
 
