@@ -1,6 +1,6 @@
 # Twingate
 
-![App Stage](https://img.shields.io/badge/App%20stage-not_ready-red.svg)
+![App Stage](https://img.shields.io/badge/App%20stage-ready-green.svg)
 ![GitHub License](https://img.shields.io/github/license/Uplandjacob/Upland-ha-addons)
 
 ![Supports aarch64 Architecture](https://img.shields.io/badge/aarch64-yes-green.svg?style=flat)
@@ -11,7 +11,9 @@
 
 ## About
 
-Deploy a twingate connector from Home Assistant.
+Deploy a Twingate Connector from Home Assistant.
+
+The app uses the Twingate Debian package on the Home Assistant Debian base image; S6 supervises the connector without running systemd.
 
 ## Install
 
@@ -31,8 +33,13 @@ or go to the **Add-on Store -> repositories** and add: <https://github.com/Uplan
 
 1. Go to [twingate.com](https://www.twingate.com) and create an account and network.
 2. Create a remote network and resource.
-3. Create a connector, choose 'docker', generate tokens and input the extra options however you want.
-4. in the 'Configuration' tab of this app, copy in the information from the Twingate website.
+3. Create a Connector and generate its access and refresh tokens.
+4. Enter the network name and tokens in the app's Configuration tab, then start the app.
+5. Check the app logs and the Twingate console for the Connector's status.
+
+The optional DNS server is used to resolve your resources. Local connection logs can be enabled in the app options.
+
+For custom startup commands, edit `twingate.sh` in the app's config folder.
 
 <!-- Other style of badges:
 [install-badge]: https://img.shields.io/badge/Install%20on%20my-Home%20Assistant-41BDF5?logo=home-assistant

@@ -1,27 +1,26 @@
 name: Twingate
-version: 0.2.1
+version: 1.0.0
 slug: twingate
-description: Twingate VPN from Home Assistant.
+description: Twingate Connector for Home Assistant.
 url: https://github.com/uplandjacob/upland-ha-addons/tree/main/twingate
-stage: experimental
 arch:
   - aarch64
   - amd64
-boot: manual
+host_network: true
 init: false
 image: ghcr.io/uplandjacob/upland-ha-addons-twingate-{arch}
 hassio_api: true
 map:
-  - config
+  - type: app_config
+    read_only: false
 options:
   network: ''
   access_token: ''
   refresh_token: ''
 
 schema:
-  network: match([a-z]+)
-  access_token: match([a-zA-Z\._]+)
-  refresh_token: match([a-zA-Z\._]+)
+  network: str
+  access_token: password
+  refresh_token: password
   custom_dns_server: str?
-  allow_local_connection: bool?
   local_connection_logs: bool?

@@ -1,0 +1,33 @@
+#!/usr/bin/with-contenv bashio
+
+set -euo pipefail
+
+for option in network access_token refresh_token; do
+    if ! bashio::config.has_value "$option"; then
+        bashio::log.fatal "The ${option} option is required."
+        exit 1
+    fi
+done
+
+export TWINGATE_NETWORK
+export TWINGATE_ACCESS_TOKEN
+export TWINGATE_REFRESH_TOKEN
+TWINGATE_NETWORK=$(bashio::config 'network')
+TWINGATE_ACCESS_TOKEN=$(bashio::config 'access_token')
+TWINGATE_REFRESH_TOKEN=$(bashio::config 'refresh_token')
+
+if bashio::config.has_value 'custom_dns_server'; then
+    export TWINGATE_DNS
+    TWINGATE_DNS=$(bashio::config 'custom_dns_server')
+fi
+
+if bashio::config.true 'local_connection_logs'; then
+    export TWINGATE_LOG_ANALYTICS=v2
+fi
+
+export TWINGATE_LABEL_DEPLOYED_BY="Upland HA Addons" 
+
+mkdir -p /run/twingate /data/twingate-connector
+export TWINGATE_API_ENDPOINT=/run/twingate/connector.sock
+export TWINGATE_CRASH_REPORTING_DIR=/data/twingate-connector
+exec twingate-connector
