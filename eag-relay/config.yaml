@@ -10,8 +10,7 @@ init: false
 image: ghcr.io/uplandjacob/upland-ha-addons-eag-relay-{arch}
 hassio_api: true
 startup: application
-map:
-  - config
+
 options:
   relayConfig:
     code-length: 5
