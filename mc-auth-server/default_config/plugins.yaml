@@ -47,8 +47,9 @@ packaged_plugins:
     build: 143
     file: "Floodgate.jar"
   authme:
-    url: "https://github.com/AuthMe/AuthMeReloaded/releases/download/{version}/AuthMe-{version}-Paper.jar"
-    version: 6.0.1
+    url: "https://cdn.modrinth.com/data/3IEZ9vol/versions/{versionID}/AuthMe-{version}-FORK-Universal.jar"
+    versionID: "oezVemzR"
+    version: 5.7.0
     file: "AuthMe.jar"
   authme_velocity:
     url: "https://github.com/4drian3d/AuthMeVelocity/releases/download/{version}/AuthMeVelocity-Paper-{version}.jar"
