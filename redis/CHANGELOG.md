@@ -1,5 +1,9 @@
 <!-- markdownlint-disable MD041 -->
 
+## 1.1.5
+
+- Bump Redis Exporter to v1.100.0
+
 ## 1.1.4
 
 - Update Redis to 8.12.2
