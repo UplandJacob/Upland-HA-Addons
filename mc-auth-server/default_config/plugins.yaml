@@ -100,7 +100,7 @@ packaged_plugins:
     file: "LuckPerms.jar"
     enabled: false
   fawe:
-    url: "https://ci.athion.net/job/FastAsyncWorldEdit/{build}/artifact/artifacts/FastAsyncWorldEdit-Paper-{version}-SNAPSHOT-{build}.jar"
+    url: "https://ci.athion.net/job/FastAsyncWorldEdit/{build}/artifact/artifacts/FastAsyncWorldEdit-Paper-{version}-SNAPSHOT.jar"
     version: 2.16.4
     build: 1458
     file: "FastAsyncWorldEdit.jar"
