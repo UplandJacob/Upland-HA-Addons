@@ -86,7 +86,7 @@ packaged_plugins:
     enabled: false
   vialegacy:
     url: "https://hangarcdn.papermc.io/plugins/ViaVersion/ViaRewindLegacySupport/versions/{version}/PAPER/ViaRewind-Legacy-Support-{version}.jar"
-    version: 1.5.2
+    version: 1.5.4
     file: "ViaRewind-Legacy-Support.jar"
     enabled: false
   skinsrestorer:
