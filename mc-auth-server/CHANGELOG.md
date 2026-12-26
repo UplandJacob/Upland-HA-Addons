@@ -1,8 +1,9 @@
 <!-- markdownlint-disable MD041 -->
 
-## 1.11.0
+## 1.11.x
 
 - MC 1.21.11
+- (1.11.1+) - Update Leaf, plugins, and the Home Assistant Java base image.
 
 ## 1.10.0
 

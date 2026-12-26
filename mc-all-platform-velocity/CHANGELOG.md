@@ -1,5 +1,11 @@
 <!-- markdownlint-disable MD041 -->
 
+## 2.4.x
+
+- Add ping passthrough, packet limit, and command rate-limit settings.
+- Update default Velocity and Eaglercraft configuration.
+- Update the proxy and plugins.
+
 ## 2.3.x (01/20/2026)
 
 - Config update error handling
