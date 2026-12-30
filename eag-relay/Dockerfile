@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/uplandjacob/ha-base-debian-java-amd64:1.1.0
+ARG BUILD_FROM=ghcr.io/uplandjacob/ha-base-debian-java-amd64:1.1.1
 FROM ${BUILD_FROM}
 
 COPY start.sh /
