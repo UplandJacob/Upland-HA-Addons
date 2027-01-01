@@ -102,8 +102,8 @@ packaged_plugins:
     enabled: false
   fawe:
     url: "https://ci.athion.net/job/FastAsyncWorldEdit/{build}/artifact/artifacts/FastAsyncWorldEdit-Paper-{version}-SNAPSHOT.jar"
-    version: 2.16.4
-    build: 1472
+    version: 2.17.1
+    build: 1475
     file: "FastAsyncWorldEdit.jar"
     enabled: false
   worldguard:
